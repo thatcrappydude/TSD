@@ -1,10 +1,11 @@
 {
     "id": 153957732,
-    "name": "sc  robtop apporved",
+    "name": "sc robtop approved",
     "author": "markouGD",
     "creators": ["waveguy66"],
     "verifier": "markouGD",
-    "verification": "https://youtu.be/UeuJn1V_pZw",
-    "percentToQualify": "65",
+    "verification": "https://youtu.be",
+    "percentToQualify": 65,
     "password": "Free To Copy",
     "records": []
+}
