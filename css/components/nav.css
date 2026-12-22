@@ -59,3 +59,16 @@
 .nav .nav__actions .nav__cta:hover:not(:active) {
     transform: translateY(-2px);
 }
+<div class="nav__dropdown">
+    <div class="nav__tab">
+        <span class="type-label-lg">Ranked Lists ▾</span>
+    </div>
+    <div class="nav__dropdown-menu">
+        <span class="nav__dropdown-header">RANKED LISTS</span>
+        <router-link class="nav__dropdown-item" to="./">Classic List</router-link>
+        <router-link class="nav__dropdown-item" to="./challenge">Challenge List</router-link>
+        <router-link class="nav__dropdown-item" to="./spam">Spam List</router-link>
+    </div>
+</div>
+
+
