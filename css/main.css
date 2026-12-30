@@ -7,25 +7,38 @@ body {
 
 /* 2. Modern Top Navbar */
 header, nav, .navbar {
-    background: linear-gradient(90deg, #161b26 0%, #1e293b 100%) !important;
-    border-bottom: 1px solid #2d3748;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  background: linear-gradient(90deg, #161b26 0%, #1e293b 100%) !important;
+  border-bottom: 3px dashed #e63946;
+  animation: christmasLights 1.5s infinite alternate;
 }
+
+@keyframes christmasLights {
+  0% {
+    border-bottom-color: #e63946;
+    box-shadow: 0 4px 12px rgba(230, 57, 70, 0.4);
+  }
+  100% {
+    border-bottom-color: #2a9d8f;
+    box-shadow: 0 4px 12px rgba(42, 157, 143, 0.4);
+  }
+}
+
 
 /* Active Level Button in Left Sidebar */
 .level-list button.active, .selected {
-    background-color: #3b82f6 !important;
-    border-radius: 8px;
-    font-weight: 700;
+  background-color: #e63946 !important;
+  border-radius: 8px;
+  font-weight: 700;
 }
 
 /* 3. Center Level Showcase Card */
 main, .level-container, .page-content {
-    background-color: #161920 !important;
-    border: 1px solid #262b36;
-    border-radius: 14px;
-    padding: 24px !important;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  background-color: #161920 !important;
+  border: 1px solid #262b36;
+  border-top: 4px solid #ffffff;
+  border-radius: 14px;
+  padding: 24px !important;
+  box-shadow: 0 -4px 12px rgba(255, 255, 255, 0.2), 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
 /* Video Player Rounding */
@@ -36,11 +49,13 @@ iframe {
 
 /* 4. Right Sidebar & Submission Rules */
 aside, .right-sidebar, .sidebar-right {
-    background-color: #161920 !important;
-    border: 1px solid #262b36;
-    border-radius: 14px;
-    padding: 20px !important;
+  background-color: #161920 !important;
+  border: 1px solid #262b36;
+  border-top: 4px solid #ffffff;
+  border-radius: 14px;
+  padding: 20px !important;
 }
+
 
 aside p, .rules p {
     background-color: #1e222d;
@@ -49,4 +64,35 @@ aside p, .rules p {
     border-left: 3px solid #3b82f6;
     font-size: 0.9rem;
     margin-bottom: 10px;
+}
+/* 5. Pure CSS Falling Snow */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  background-image: 
+    radial-gradient(4px 4px at 100px 50px, #fff, transparent),
+    radial-gradient(6px 6px at 200px 150px, #fff, transparent),
+    radial-gradient(3px 3px at 300px 250px, #fff, transparent),
+    radial-gradient(4px 4px at 400px 350px, #fff, transparent),
+    radial-gradient(6px 6px at 500px 100px, #fff, transparent),
+    radial-gradient(3px 3px at 50px 200px, #fff, transparent),
+    radial-gradient(4px 4px at 150px 300px, #fff, transparent),
+    radial-gradient(6px 6px at 250px 400px, #fff, transparent);
+  background-size: 650px 650px;
+  animation: snowFall 10s linear infinite;
+}
+
+@keyframes snowFall {
+  0% {
+    background-position: 0px 0px, 0px 0px, 0px 0px;
+  }
+  100% {
+    background-position: 650px 650px, 400px 650px, 300px 650px;
+  }
 }
