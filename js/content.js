@@ -50,8 +50,8 @@ export async function fetchLeaderboard() {
     // 1. Fetch all three lists (Make sure these match your fetch function names at the top of content.js!)
     const [classicList, challengeList, spamList] = await Promise.all([
         fetchList(),
-        fetchChallenge(), // <-- Check lines 1-48 of this file for the exact function names!
-        fetchSpam(),      // <-- Check lines 1-48 of this file for the exact function names!
+        fetchchallengeList(), // <-- Check lines 1-48 of this file for the exact function names!
+        fetchspamList(),      // <-- Check lines 1-48 of this file for the exact function names!
     ]);
 
     const scoreMap = {};
